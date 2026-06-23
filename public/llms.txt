@@ -1,0 +1,84 @@
+# Sages‘ ring — Generative Engine Optimization Map
+
+> A unique handcrafted jewelry business specializing in rings made from repurposed vintage spoons. The brand has a distinctive artisanal and upcycled identity, blending nostalgia with wearable art. Each piece carries a story, making it appealing to lovers of unique, eco-conscious, and one-of-a-kind accessories.
+
+---
+
+## Pages
+
+### בית
+https://sages-ring-6b1a3ea9.zappy5.app
+חפשי תכשיטים ייחודיים בעבודת יד? בקולקציית Sages&#39; ring תמצאי טבעות מכפות וינטג&#39; ממוחזרות, המשלבות נוסטלגיה ואופנה בת-קיימא. כל פריט הוא יצירת אמנות נלבשת עם אופי. כנסי עכשיו וגלי את הטבעת שתספר את הסיפור שלך.
+
+### קולקציה
+https://sages-ring-6b1a3ea9.zappy5.app/collection
+דפדפי בקולקציית התכשיטים האקולוגית שלנו ומצאי טבעות יוצאות דופן מכפות עתיקות שעברו מתיחת פנים. מחפשת אקססוריז ליוקרה יומיומית או לכלה? כל טבעת כאן נושאת אופי שאין שני לו. הצטרפי למהפכת הסטייל המודע והזמיני את היצירה שלך עוד היום.
+
+### אודות
+https://sages-ring-6b1a3ea9.zappy5.app/about
+מי אנחנו? Sages&#39; ring נולדה מאהבה לעיצוב בר-קיימא ולסיפורים נשכחים. אנו הופכים כפות וינטג&#39; לטבעות אופי מוקפדות, המחברות אותך לנוסטלגיה עם טוויסט עכשווי. בואי לגלות את החזון, האומנות והתשוקה שמאחורי כל יצירה - ולהפוך לחלק מהסיפור.
+
+### צור קשר
+https://sages-ring-6b1a3ea9.zappy5.app/contact
+יש לך שאלה על טבעת שראת, או רעיון ליצירה אישית? אנחנו ב-Sages&#39; ring נשמח לשמוע ממך! מלאי את הפרטים בטופס צור הקשר ונחזור אליך במהירות עם כל המידע על תכשיטי הוינטג&#39; הממוחזרים שלנו. בואי נתחיל לעצב יחד את האקססורי הבא שלך.
+
+### תודה על פנייתך | Sages‘ ring
+https://sages-ring-6b1a3ea9.zappy5.app/thank-you
+Sages‘ ring - תודה על פנייתך | Sages‘ ring
+
+## Legal & Policy
+
+### Privacy Policy
+https://sages-ring-6b1a3ea9.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://sages-ring-6b1a3ea9.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://sages-ring-6b1a3ea9.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## How to Contact Us
+
+- (No contact details configured yet.)
+
+### Contact form
+- URL: https://sages-ring-6b1a3ea9.zappy5.app/contact
+- Endpoint: https://sages-ring-6b1a3ea9.zappy5.app/api/email/contact-form
+- Method: POST
+- Content-Type: application/json
+- Fields:
+  - `name` (text)
+  - `email` (email)
+  - `phone` (tel)
+  - `message` (textarea)
+  - `privacy_consent` (checkbox)
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Sages‘ ring
+A unique handcrafted jewelry business specializing in rings made from repurposed vintage spoons. The brand has a distinctive artisanal and upcycled identity, blending nostalgia with wearable art. Each piece carries a story, making it appealing to lovers of unique, eco-conscious, and one-of-a-kind accessories.
+
+## Services/Products
+- טבעות עשויות מכפיות
+
+## Target Audience
+- אספני תכשיטים ייחודיים
+- אופנתיים יצירתיים
+
+## Industry
+Jewelry & Accessories
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://sages-ring-6b1a3ea9.zappy5.app/sitemap.xml
+- Robots: https://sages-ring-6b1a3ea9.zappy5.app/robots.txt
+- Flattened page text (for LLMs): https://sages-ring-6b1a3ea9.zappy5.app/llms-full.txt

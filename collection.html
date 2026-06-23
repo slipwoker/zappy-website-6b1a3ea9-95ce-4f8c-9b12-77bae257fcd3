@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>אצרי את הסטייל שלך: טבעות וינטג&#39; בהזמנה אישית — Sages&#39; ring</title>
+    <meta name="description" content="דפדפי בקולקציית התכשיטים האקולוגית שלנו ומצאי טבעות יוצאות דופן מכפות עתיקות שעברו מתיחת פנים. מחפשת אקססוריז ליוקרה יומיומית או לכלה? כל טבעת כאן נושאת אופי שאין שני לו. הצטרפי למהפכת הסטייל המודע והזמיני את היצירה שלך עוד היום.">
+    <meta name="keywords" content="jewelry accessories online, bridal accessories jewelry, קולקציית טבעות, תכשיטי וינטג' ממוחזרים, Rings with character">
+    
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <!-- Zappy Analytics -->
+<script>
+(function() {
+  'use strict';
+  
+  // Configuration
+  var config = {
+    websiteId: '6b1a3ea9-95ce-4f8c-9b12-77bae257fcd3',
+    apiUrl: 'https://api.zappy5.com/api/analytics/track',
+    sessionDuration: 30 * 60 * 1000, // 30 minutes
+    visitorDuration: 30 * 24 * 60 * 60 * 1000, // 30 days
+    trackPageViews: true,
+    trackClicks: true,
+    trackFormSubmissions: true
+  };
+  
+  // Generate or retrieve persistent visitor ID (30 days)
+  function getVisitorId() {
+    var visitorKey = 'zappy_visitor_' + config.websiteId;
+    var visitor = null;
+    
+    try {
+      visitor = localStorage.getItem(visitorKey);
+      if (visitor) {
+        var visitorData = JSON.parse(visitor);
+        var now = Date.now();
+        
+        // Check if visitor ID is still valid (30 days)
+        if (now - visitorData.created < config.visitorDuration) {
+          // Update last seen timestamp
+          visitorData.lastSeen = now;
+          localStorage.setItem(visitorKey, JSON.stringify(visitorData));
+          return visitorData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: LocalStorage not available');
+    }
+    
+    // Generate new visitor ID
+    var newVisitorId = 'zv_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      localStorage.setItem(visitorKey, JSON.stringify({
+        id: newVisitorId,
+        created: Date.now(),
+        lastSeen: Date.now()
+      }));
+    } catch (e) {
+      // Continue without local storage
+    }
+    
+    return newVisitorId;
+  }
+  
+  // Generate or retrieve session ID (30 minutes)
+  function getSessionId() {
+    var sessionKey = 'zappy_session_' + config.websiteId;
+    var session = null;
+    
+    try {
+      session = sessionStorage.getItem(sessionKey);
+      if (session) {
+        var sessionData = JSON.parse(session);
+        var now = Date.now();
+        
+        // Check if session is still valid
+        if (now - sessionData.timestamp < config.sessionDuration) {
+          // Update timestamp
+          sessionData.timestamp = now;
+          sessionStorage.setItem(sessionKey, JSON.stringify(sessionData));
+          return sessionData.id;
+        }
+      }
+    } catch (e) {
+      console.warn('Zappy Analytics: SessionStorage not available');
+    }
+    
+    // Generate new session ID
+    var newSessionId = 'zs_' + Date.now() + '_' + Math.random().toString(36).substr(2, 9);
+    
+    try {
+      sessionStorage.setItem(sessionKey, JSON.stringify({
+        id: newSessionId,
+        timestamp: Date.now()
+      }));
+    } catch (e) {
+      // Continue without session storage
+    }
+    
+    return newSessionId;
+  }
+  
+  var visitorId = getVisitorId();
+  var sessionId = getSessionId();
+  
+  // Track an event
+  function trackEvent(eventType, data) {
+    data = data || {};
+    
+    var eventData = {
+      website_id: config.websiteId,
+      event_type: eventType,
+      page_path: window.location.pathname,
+      referrer: document.referrer || 'direct',
+      visitor_id: visitorId,
+      session_id: sessionId,
+      metadata: data
+    };
+    
+    // Use sendBeacon if available (better for page unload events)
+    if (navigator.sendBeacon) {
+      var blob = new Blob([JSON.stringify(eventData)], { type: 'application/json' });
+      navigator.sendBeacon(config.apiUrl, blob);
+    } else {
+      // Fallback to fetch
+      fetch(config.apiUrl, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json'
+        },
+        body: JSON.stringify(eventData),
+        keepalive: true
+      }).catch(function(error) {
+        console.warn('Zappy Analytics: Failed to track event', error);
+      });
+    }
+  }
+  
+  // Track page view
+  if (config.trackPageViews) {
+    trackEvent('pageview', {
+      title: document.title,
+      url: window.location.href
+    });
+  }
+  
+  // Track clicks on important elements
+  if (config.trackClicks) {
+    document.addEventListener('click', function(e) {
+      var target = e.target;
+      
+      // Track button clicks (counted as actions)
+      if (target.tagName === 'BUTTON' || target.closest('button')) {
+        var button = target.tagName === 'BUTTON' ? target : target.closest('button');
+        var clickMeta = {
+          element: 'button',
+          text: button.textContent.trim().substring(0, 100),
+          id: button.id || null,
+          class: button.className || null
+        };
+        
+        trackEvent('click', clickMeta);
+      }
+      
+      // Track link clicks (navigation - not counted as actions)
+      else if (target.tagName === 'A' || target.closest('a')) {
+        var link = target.tagName === 'A' ? target : target.closest('a');
+        var navMeta = {
+          element: 'link',
+          text: link.textContent.trim().substring(0, 100),
+          href: link.href,
+          external: link.hostname !== window.location.hostname
+        };
+        
+        trackEvent('navigation', navMeta);
+      }
+    }, true);
+  }
+  
+  
+  // Track form submissions
+  if (config.trackFormSubmissions) {
+    document.addEventListener('submit', function(e) {
+      var form = e.target;
+      
+      trackEvent('form_submit', {
+        form_id: form.id || null,
+        form_name: form.name || null,
+        form_action: form.action || null,
+        form_method: form.method || 'GET'
+      });
+    }, true);
+  }
+  
+  // Track time on page (send on page unload)
+  var pageLoadTime = Date.now();
+  
+  window.addEventListener('beforeunload', function() {
+    var timeOnPage = Math.floor((Date.now() - pageLoadTime) / 1000); // in seconds
+    
+    trackEvent('page_unload', {
+      time_on_page: timeOnPage,
+      page_path: window.location.pathname
+    });
+  });
+  
+  // Expose tracking function globally for custom events
+  window.zappyAnalytics = {
+    track: trackEvent,
+    getVisitorId: function() { return visitorId; },
+    getSessionId: function() { return sessionId; }
+  };
+  
+})();
+</script>
+<!-- End Zappy Analytics -->
+    <meta property="og:title" content="אצרי את הסטייל שלך: טבעות וינטג&#39; בהזמנה אישית — Sages&#39; ring">
+    <meta property="og:description" content="דפדפי בקולקציית התכשיטים האקולוגית שלנו ומצאי טבעות יוצאות דופן מכפות עתיקות שעברו מתיחת פנים. מחפשת אקססוריז ליוקרה יומיומית או לכלה? כל טבעת כאן נושאת אופי שאין שני לו. הצטרפי למהפכת הסטייל המודע והזמיני את היצירה שלך עוד היום.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="אצרי את הסטייל שלך: טבעות וינטג&#39; בהזמנה אישית — Sages&#39; ring">
+    <meta name="twitter:description" content="דפדפי בקולקציית התכשיטים האקולוגית שלנו ומצאי טבעות יוצאות דופן מכפות עתיקות שעברו מתיחת פנים. מחפשת אקססוריז ליוקרה יומיומית או לכלה? כל טבעת כאן נושאת אופי שאין שני לו. הצטרפי למהפכת הסטייל המודע והזמיני את היצירה שלך עוד היום.">
+    <meta property="og:type" content="website">
+  <meta property="og:locale" content="he_IL">
+  
+  
+  
+  
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    .skip-link { position: absolute; top: 0; left: 0; transform: translateY(-200%); padding: 12px 18px; background: var(--bg-dark, #1a1a1a); color: var(--text-light, #fff); font-weight: 600; border-radius: 0 0 8px 0; z-index: 10000; }
+    .skip-link:focus { transform: none; outline: 2px solid var(--ring, #fff); outline-offset: 2px; }
+    :focus-visible { outline: 2px solid var(--ring, currentColor); outline-offset: 3px; }
+  </style>
+
+
+  
+    <!-- Favicons -->
+    <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48x48.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512x512.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <!-- Cookie Consent -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.css">
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-cookieconsent@3/dist/cookieconsent.umd.js"></script>
+    <!-- Mickidum Accessibility Toolbar -->
+    <script src="https://cdn.jsdelivr.net/gh/mickidum/acc_toolbar/acctoolbar/acctoolbar.min.js"></script>
+    <link rel="stylesheet" href="/styles.css">
+    <script>window.ZAPPY_WEBSITE_ID = "6b1a3ea9-95ce-4f8c-9b12-77bae257fcd3"; window.ZAPPY_API_BASE = "https://api.zappy5.com";</script>
+
+    <style id="zappy-dropdown-submenu-styles">
+      /* ========== DESKTOP DROPDOWN SUBMENU STYLES ========== */
+      /* Base styles for dropdown submenus - parent must be positioned */
+      .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) { position: relative; }
+      /* Submenu base - hidden by default */
+      .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu { display: block !important; position: absolute !important; top: 100%; left: 0; min-width: 220px; background: white; border-radius: 8px; box-shadow: 0 8px 25px rgba(0,0,0,0.15); padding: 8px 0; opacity: 0; visibility: hidden; transform: translateY(10px); transition: all 0.3s ease; z-index: 1000; list-style: none; pointer-events: none; }
+      /* CRITICAL: Desktop hover styles to show dropdown */
+      .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu { opacity: 1 !important; visibility: visible !important; transform: translateY(0) !important; pointer-events: auto !important; }
+      /* Submenu item styling */
+      .sub-menu li { list-style: none; margin: 0; padding: 0; }
+      .sub-menu a { display: block !important; padding: 10px 16px !important; color: var(--text-dark, #333) !important; font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color 0.2s; }
+      .sub-menu .zappy-nav-child > a { padding-left: 28px !important; font-size: 0.9em !important; opacity: 0.85 !important; }
+      [dir="rtl"] .sub-menu .zappy-nav-child > a, html[lang="he"] .sub-menu .zappy-nav-child > a, html[lang="ar"] .sub-menu .zappy-nav-child > a { padding-left: 10px !important; padding-right: 28px !important; }
+      .sub-menu .zappy-nav-parent > a { font-weight: 600 !important; }
+      .sub-menu a:hover { background-color: #f5f5f5; }
+      /* RTL (Hebrew/Arabic) dropdown positioning */
+      [dir="rtl"] .nav-menu .sub-menu, [dir="rtl"] nav .sub-menu, [dir="rtl"] .navbar .sub-menu, html[lang="he"] .nav-menu .sub-menu, html[lang="he"] nav .sub-menu, html[lang="he"] .navbar .sub-menu, html[lang="ar"] .nav-menu .sub-menu, html[lang="ar"] nav .sub-menu, html[lang="ar"] .navbar .sub-menu { left: auto !important; right: 0 !important; }
+      /* Hide empty dropdown menus (exclude catalog sub-menus that use <a> children instead of <li>) */
+      .sub-menu:empty, .sub-menu:not(:has(li:not(.zappy-hidden-menu-item))):not(:has(> a)), .sub-menu:not(:has(li)):not(:has(> a)) { display: none !important; opacity: 0 !important; visibility: hidden !important; pointer-events: none !important; }
+      /* Desktop: show submenu on Menu Group hover */
+      li:has(.menu-group-title):hover > .sub-menu { opacity: 1 !important; visibility: visible !important; transform: translateY(0) !important; pointer-events: auto !important; }
+      /* Menu Group title styling */
+      .nav-menu > li > .menu-group-title, #navMenu > li > .menu-group-title { display: inline-block; padding: 0.5rem 1rem; cursor: default; user-select: none; }
+      
+      /* ========== MOBILE SUBMENU STYLES ========== */
+      @media (max-width: 768px) {
+        .nav-menu .sub-menu, nav .sub-menu, .navbar .sub-menu, #navMenu .sub-menu { position: static !important; transform: none !important; box-shadow: none !important; background: transparent !important; max-height: 0; overflow: hidden; opacity: 0; visibility: hidden; transition: max-height 0.3s ease, opacity 0.3s ease; padding: 0 !important; border-radius: 0 !important; }
+        .navbar .sub-menu.mobile-expanded, .nav-menu .sub-menu.mobile-expanded, #navMenu .sub-menu.mobile-expanded { max-height: none !important; overflow-y: visible !important; opacity: 1 !important; visibility: visible !important; padding: 8px 0 8px 16px !important; }
+        [dir="rtl"] .sub-menu.mobile-expanded, html[lang="he"] .sub-menu.mobile-expanded { padding: 8px 16px 8px 0 !important; }
+        /* Disable hover behavior on mobile */
+        .nav-menu li:hover > .sub-menu, nav li:hover > .sub-menu, .navbar li:hover > .sub-menu, #navMenu li:hover > .sub-menu { opacity: 0; visibility: hidden; pointer-events: none; }
+        .nav-menu li > .sub-menu.mobile-expanded, nav li > .sub-menu.mobile-expanded, .navbar li > .sub-menu.mobile-expanded, #navMenu li > .sub-menu.mobile-expanded { opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; }
+        .nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu) { display: flex !important; flex-wrap: wrap !important; align-items: center !important; position: relative !important; min-height: 44px !important; }
+        .nav-menu li:has(.sub-menu) > a, nav li:has(.sub-menu) > a, .navbar li:has(.sub-menu) > a, #navMenu li:has(.sub-menu) > a { flex: 1 !important; min-width: 0 !important; }
+        .nav-menu li:has(.sub-menu) > .menu-group-title, nav li:has(.sub-menu) > .menu-group-title, .navbar li:has(.sub-menu) > .menu-group-title, #navMenu li:has(.sub-menu) > .menu-group-title { flex: 1 !important; min-width: 0 !important; padding: 0 !important; line-height: inherit !important; }
+        .nav-menu li:has(.sub-menu) > .sub-menu, nav li:has(.sub-menu) > .sub-menu, .navbar li:has(.sub-menu) > .sub-menu, #navMenu li:has(.sub-menu) > .sub-menu { flex-basis: 100% !important; width: 100% !important; }
+        .nav-menu li:has(.sub-menu) > a [class*="chevron"], .nav-menu li:has(.sub-menu) > a [class*="arrow"], .nav-menu li:has(.sub-menu) > a .fa-chevron-down, .nav-menu li:has(.sub-menu) > a .fa-angle-down, nav li:has(.sub-menu) > a [class*="chevron"], nav li:has(.sub-menu) > a [class*="arrow"], #navMenu li:has(.sub-menu) > a [class*="chevron"], #navMenu li:has(.sub-menu) > a [class*="arrow"] { display: none !important; visibility: hidden !important; }
+        .mobile-submenu-toggle { display: flex !important; align-items: center !important; justify-content: center !important; width: 44px !important; height: auto !important; background: transparent !important; border: none !important; cursor: pointer !important; color: var(--text-light) !important; position: static !important; flex-shrink: 0 !important; align-self: stretch !important; z-index: 2 !important; padding: 0 !important; margin: 0 !important; }
+        .mobile-submenu-toggle::after { content: '' !important; width: 0 !important; height: 0 !important; border-left: 6px solid transparent !important; border-right: 6px solid transparent !important; border-top: 7px solid currentColor !important; transition: transform 0.3s ease !important; }
+        .mobile-submenu-toggle.expanded::after { transform: rotate(180deg) !important; }
+        .sub-menu a { padding: 10px 0 !important; display: block !important; color: var(--text-light) !important; white-space: normal !important; }
+        .sub-menu .zappy-nav-child > a { padding-left: 28px !important; font-size: 0.9em !important; opacity: 0.85 !important; }
+        [dir="rtl"] .sub-menu .zappy-nav-child > a, html[lang="he"] .sub-menu .zappy-nav-child > a, html[lang="ar"] .sub-menu .zappy-nav-child > a { padding-left: 0 !important; padding-right: 28px !important; }
+        .sub-menu .zappy-nav-parent > a { font-weight: 600 !important; }
+        .nav-menu.active, #navMenu.active { max-width: 100vw !important; overflow-x: hidden !important; box-sizing: border-box !important; }
+        .navbar .sub-menu li a, nav.navbar .sub-menu li a, .zappy-products-dropdown .sub-menu a { color: var(--text-light) !important; }
+      }
+      @media (min-width: 769px) { .mobile-submenu-toggle { display: none !important; } }
+    </style>
+
+    <style id="zappy-widget-visibility">
+      html[dir="rtl"] .whatsapp-float { right: 20px !important; left: auto !important; }
+      html[dir="ltr"] .whatsapp-float, html:not([dir]) .whatsapp-float { left: 20px !important; right: auto !important; }
+      html[dir="rtl"] #mic-access-tool-general-button, html[dir="rtl"] .mic-access-tool-general-button,
+      html[dir="rtl"] #mic-init-access-tool .mic-access-tool-general-button,
+      html[dir="rtl"] #mic-init-access-tool #mic-access-tool-general-button,
+      html[dir="rtl"] ._access-icon { left: 20px !important; right: auto !important; }
+      html[dir="ltr"] #mic-access-tool-general-button, html[dir="ltr"] .mic-access-tool-general-button,
+      html[dir="ltr"] #mic-init-access-tool .mic-access-tool-general-button,
+      html[dir="ltr"] #mic-init-access-tool #mic-access-tool-general-button,
+      html[dir="ltr"] ._access-icon,
+      html:not([dir]) #mic-access-tool-general-button, html:not([dir]) .mic-access-tool-general-button,
+      html:not([dir]) #mic-init-access-tool .mic-access-tool-general-button,
+      html:not([dir]) #mic-init-access-tool #mic-access-tool-general-button,
+      html:not([dir]) ._access-icon { right: 20px !important; left: auto !important; }
+      @media (max-width: 768px) { .whatsapp-float { display: flex !important; } }
+      @media (min-width: 769px) { .whatsapp-float { display: flex !important; } }
+      @media (max-width: 768px) {
+        #mic-access-tool-general-button, .mic-access-tool-general-button,
+        #mic-init-access-tool .mic-access-tool-general-button, #mic-init-access-tool #mic-access-tool-general-button,
+        ._access-icon { display: flex !important; visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; }
+        #mic-access-tool-box.opened-mic-access-tool, .mic-access-tool-box.opened-mic-access-tool,
+        #mic-init-access-tool #mic-access-tool-box.opened-mic-access-tool {
+          visibility: visible !important; opacity: 1 !important; pointer-events: auto !important;
+        }
+      }
+      @media (min-width: 769px) {
+        #mic-access-tool-general-button, .mic-access-tool-general-button,
+        #mic-init-access-tool .mic-access-tool-general-button, #mic-init-access-tool #mic-access-tool-general-button,
+        ._access-icon { display: flex !important; visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; }
+        #mic-access-tool-box.opened-mic-access-tool, .mic-access-tool-box.opened-mic-access-tool,
+        #mic-init-access-tool #mic-access-tool-box.opened-mic-access-tool {
+          visibility: visible !important; opacity: 1 !important; pointer-events: auto !important;
+        }
+      }
+    </style>
+</head>
+<body>
+<a class="skip-link" href="#main">דלג לתוכן הראשי</a>
+  <nav class="navbar">
+  <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+    <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+      <path d="M3 12h18M3 6h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+    <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" style="display: none;">
+      <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </svg>
+  </button>
+  
+  <button class="phone-header-btn" data-phone="[business_phone]" aria-label="Call">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+    </svg>
+  </button>
+  
+  <div class="nav-container">
+    <div class="nav-right-group"><div class="nav-brand">
+      <a href="/" class="logo-link"><img class="logo" src="/assets/site---------image-1.webp" alt="Sages‘ ring"></a>
+    </div><ul id="navMenu" class="nav-menu"><li><a href="/">בית</a></li><li><a href="/collection">קולקציה</a></li><li><a href="/about">אודות</a></li><li class="mobile-contact-link nav-cta-mobile-item"><a href="/contact" class="nav-cta-btn">צור קשר</a></li></ul></div>
+    
+    
+    
+    <div class="nav-cta-container">
+      <a href="/contact" class="nav-cta-btn">צור קשר</a>
+    </div>
+  </div>
+</nav>
+<script>
+
+// Navbar Mobile Menu Toggle and Contrast Fix
+(function() {
+  // Use 'load' event instead of 'DOMContentLoaded' to ensure we run AFTER all other scripts
+  window.addEventListener('load', function() {
+    
+    // FIX MOBILE BUTTON CONTRAST
+    // Detect navbar background color and apply contrasting color to mobile buttons
+    const navbar = document.querySelector('.navbar, nav, header');
+    if (!navbar) {
+      console.log('[Navbar] Navbar element not found');
+      return;
+    }
+    
+    // DECLARE VARIABLES EARLY to avoid Temporal Dead Zone errors
+    // These are used in multiple places below
+    let mobileToggle = document.getElementById('mobileToggle') ||
+                       document.querySelector('.mobile-toggle') ||
+                       document.querySelector('.hamburger') ||
+                       document.querySelector('.hamburger-menu') ||
+                       document.querySelector('.menu-toggle') ||
+                       document.querySelector('.burger-menu') ||
+                       document.querySelector('[aria-label="Menu"]') ||
+                       document.querySelector('[aria-label="תפריט"]');
+    
+    const phoneBtn = document.querySelector('.phone-header-btn');
+    
+    const computedStyle = window.getComputedStyle(navbar);
+    let bgColor = computedStyle.backgroundColor;
+    
+    console.log('[Navbar] Initial navbar background:', bgColor);
+    
+    // Check if background is transparent or rgba with 0 alpha
+    const isTransparent = bgColor === 'transparent' || 
+                         bgColor === 'rgba(0, 0, 0, 0)' ||
+                         (bgColor.startsWith('rgba') && bgColor.includes(', 0)'));
+    
+    if (isTransparent) {
+      // Check for background-image or gradient
+      const bgImage = computedStyle.backgroundImage;
+      if (bgImage && bgImage !== 'none') {
+        console.log('[Navbar] Navbar has background image/gradient, using dark text');
+        bgColor = 'rgb(240, 240, 240)'; // Assume light background
+      } else {
+        // Transparent navbar - check body background
+        const bodyBg = window.getComputedStyle(document.body).backgroundColor;
+        console.log('[Navbar] Navbar transparent, using body background:', bodyBg);
+        bgColor = bodyBg;
+      }
+    }
+    
+    // Calculate luminance to determine if background is light or dark
+    const rgb = bgColor.match(/\d+/g);
+    if (rgb && rgb.length >= 3) {
+      const r = parseInt(rgb[0]);
+      const g = parseInt(rgb[1]);
+      const b = parseInt(rgb[2]);
+      const luminance = (0.299 * r + 0.587 * g + 0.114 * b) / 255;
+      
+      // Mobile button colors are set by Claude's AI-generated CSS (same as .nav-menu a)
+      // No dynamic color overrides needed - colors come from the generated navbar CSS
+      console.log('[Navbar] Mobile button colors preserved from Claude CSS (luminance:', luminance.toFixed(2) + ')');
+      
+      // FIX ICON SIZES - Ensure SVGs are properly sized and visible
+      // INJECT CRITICAL CSS TO OVERRIDE ANY CONFLICTING RULES
+      const criticalCSS = document.createElement('style');
+      criticalCSS.id = 'zappy-mobile-nav-fix';
+      const htmlLang = document.documentElement.lang || 'en';
+      const htmlDir = document.documentElement.dir || 'ltr';
+      // Check both dir attribute AND lang for RTL detection
+      // dir="rtl" is the most reliable indicator
+      const isRTL = htmlDir === 'rtl' || htmlLang === 'he' || htmlLang === 'ar';
+      
+      criticalCSS.textContent = `
+        /* Hide mobile buttons on desktop, show only on mobile */
+        @media (min-width: 769px) {
+          .mobile-toggle,
+          .phone-header-btn {
+            display: none !important;
+          }
+        }
+        
+        /* Show and position mobile buttons correctly on mobile */
+        @media (max-width: 768px) {
+          .navbar,
+          nav.navbar {
+            min-height: 70px !important;
+          }
+
+          .mobile-toggle,
+          .phone-header-btn {
+            position: absolute !important;
+            top: 0 !important;
+            bottom: 0 !important;
+            margin-top: auto !important;
+            margin-bottom: auto !important;
+            transform: none !important;
+            z-index: 1001 !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            width: 36px !important;
+            height: 36px !important;
+            border-radius: 50% !important;
+            border: none !important;
+            cursor: pointer !important;
+            padding: 6px !important;
+            background: none !important;
+            color: var(--nav-text, var(--text-light)) !important;
+            touch-action: manipulation !important;
+            -webkit-tap-highlight-color: transparent !important;
+          }
+
+          html[data-zappy-site-type="ecommerce"] .phone-header-btn,
+          body[data-zappy-site-type="ecommerce"] .phone-header-btn,
+          html[data-zappy-site-type="ecommerce"] header .phone-header-btn,
+          html[data-zappy-site-type="ecommerce"] nav .phone-header-btn {
+            display: none !important;
+            visibility: hidden !important;
+            width: 0 !important;
+            height: 0 !important;
+            min-width: 0 !important;
+            overflow: hidden !important;
+          }
+          
+          /* LTR positioning (default): hamburger LEFT, phone RIGHT */
+          html:not([dir="rtl"]):not([lang="he"]):not([lang="ar"]) .mobile-toggle,
+          html[dir="ltr"] .mobile-toggle {
+            left: 12px !important;
+            right: auto !important;
+          }
+          html:not([dir="rtl"]):not([lang="he"]):not([lang="ar"]) .phone-header-btn,
+          html[dir="ltr"] .phone-header-btn {
+            right: 12px !important;
+            left: auto !important;
+          }
+          
+          /* RTL positioning: hamburger RIGHT, phone LEFT */
+          html[dir="rtl"] .mobile-toggle,
+          html[lang="he"] .mobile-toggle,
+          html[lang="ar"] .mobile-toggle {
+            right: 12px !important;
+            left: auto !important;
+          }
+          html[dir="rtl"] .phone-header-btn,
+          html[lang="he"] .phone-header-btn,
+          html[lang="ar"] .phone-header-btn {
+            left: 12px !important;
+            right: auto !important;
+          }
+          
+          /* CRITICAL: Ensure nav-container has min-height on mobile */
+          /* All children are positioned absolutely/fixed on mobile, so height:auto collapses to 0 */
+          .nav-container {
+            min-height: 70px !important;
+            position: relative !important;
+          }
+          
+          /* Ensure SVG icons are properly sized and inherit color */
+          .mobile-toggle svg,
+          .phone-header-btn svg {
+            width: 24px !important;
+            height: 24px !important;
+            /* Don't force display - let JavaScript control hamburger/close toggle */
+          }
+          
+          /* Reset nav-cta-container on mobile - remove desktop box-shadow/padding */
+          /* that creates a visible ghost box when CTA button is hidden */
+          .nav-cta-container {
+            box-shadow: none !important;
+            padding: 0 !important;
+          }
+          
+          /* Hide nav-cta-container entirely on mobile when there's no lang-switcher */
+          /* (only the CTA button is inside, and it's hidden on mobile) */
+          .nav-cta-container:not(:has(.lang-switcher)) {
+            display: none !important;
+          }
+          
+          /* CRITICAL: Prevent hero image fade gradient from bleeding over headline text */
+          /* The .image-fade-gradient has bottom: -30px (extends below parent) */
+          /* On mobile stacked layout, this overlaps the h1 text below the image */
+          .hero-image-column {
+            overflow: hidden !important;
+          }
+          .image-fade-gradient {
+            bottom: 0 !important;
+          }
+          
+          /* Hide desktop language switcher on mobile - hamburger menu handles it */
+          /* High specificity to override stored CSS */
+          .lang-switcher,
+          .nav-cta-container .lang-switcher,
+          .nav-container .lang-switcher,
+          .navbar .lang-switcher,
+          .navbar .nav-cta-container .lang-switcher {
+            display: none !important;
+          }
+        }
+      `;
+      
+      // Remove existing fix if present and inject new one
+      const existing = document.getElementById('zappy-mobile-nav-fix');
+      if (existing) existing.remove();
+      document.head.appendChild(criticalCSS);
+      
+      console.log('[Navbar] Critical CSS injected for mobile nav positioning');
+      
+      // ONLY apply inline positioning styles on mobile viewport
+      // On desktop, the CSS handles hiding these buttons with display: none
+      // Inline styles were breaking desktop layout by overriding CSS
+      const isMobileViewport = window.innerWidth <= 768;
+      
+      if (mobileToggle) {
+        // Icon sizing applies to all viewports for consistency
+        const hamburgerIcon = mobileToggle.querySelector('.hamburger-icon');
+        const closeIcon = mobileToggle.querySelector('.close-icon');
+        
+        if (hamburgerIcon) {
+          hamburgerIcon.style.setProperty('width', '24px', 'important');
+          hamburgerIcon.style.setProperty('height', '24px', 'important');
+          hamburgerIcon.style.setProperty('display', 'block', 'important'); // Show hamburger by default
+        }
+        if (closeIcon) {
+          closeIcon.style.setProperty('width', '24px', 'important');
+          closeIcon.style.setProperty('height', '24px', 'important');
+          closeIcon.style.setProperty('display', 'none', 'important'); // Hide close icon by default
+        }
+        
+        // ONLY set positioning inline styles on mobile
+        if (isMobileViewport) {
+          mobileToggle.style.setProperty('position', 'absolute', 'important');
+          mobileToggle.style.setProperty('top', '0', 'important');
+          mobileToggle.style.setProperty('bottom', '0', 'important');
+          mobileToggle.style.setProperty('margin-top', 'auto', 'important');
+          mobileToggle.style.setProperty('margin-bottom', 'auto', 'important');
+          mobileToggle.style.setProperty('transform', 'none', 'important');
+          mobileToggle.style.setProperty('z-index', '1001', 'important');
+          
+          // Clear any inline left/right so CSS can take over based on html[dir]
+          mobileToggle.style.removeProperty('left');
+          mobileToggle.style.removeProperty('right');
+          
+          console.log('[Navbar] Mobile toggle positioning applied (mobile viewport)');
+        } else {
+          // On desktop, clear any positioning styles to let CSS handle it
+          mobileToggle.style.removeProperty('position');
+          mobileToggle.style.removeProperty('top');
+          mobileToggle.style.removeProperty('transform');
+          mobileToggle.style.removeProperty('z-index');
+          mobileToggle.style.removeProperty('left');
+          mobileToggle.style.removeProperty('right');
+          console.log('[Navbar] Desktop viewport - cleared mobile toggle inline positioning');
+        }
+      }
+      
+      if (phoneBtn) {
+        // Icon sizing applies to all viewports
+        const phoneIcon = phoneBtn.querySelector('svg');
+        if (phoneIcon) {
+          phoneIcon.style.width = '24px';
+          phoneIcon.style.height = '24px';
+          phoneIcon.setAttribute('width', '24');
+          phoneIcon.setAttribute('height', '24');
+        }
+        
+        // ONLY set positioning inline styles on mobile
+        if (isMobileViewport) {
+          phoneBtn.style.setProperty('position', 'absolute', 'important');
+          phoneBtn.style.setProperty('top', '0', 'important');
+          phoneBtn.style.setProperty('bottom', '0', 'important');
+          phoneBtn.style.setProperty('margin-top', 'auto', 'important');
+          phoneBtn.style.setProperty('margin-bottom', 'auto', 'important');
+          phoneBtn.style.setProperty('transform', 'none', 'important');
+          phoneBtn.style.setProperty('z-index', '1001', 'important');
+          
+          // Clear any inline left/right so CSS can take over based on html[dir]
+          phoneBtn.style.removeProperty('left');
+          phoneBtn.style.removeProperty('right');
+          
+          console.log('[Navbar] Phone button positioning applied (mobile viewport)');
+        } else {
+          // On desktop, clear any positioning styles to let CSS handle it
+          phoneBtn.style.removeProperty('position');
+          phoneBtn.style.removeProperty('top');
+          phoneBtn.style.removeProperty('transform');
+          phoneBtn.style.removeProperty('z-index');
+          phoneBtn.style.removeProperty('left');
+          phoneBtn.style.removeProperty('right');
+          console.log('[Navbar] Desktop viewport - cleared phone button inline positioning');
+        }
+      }
+    } else {
+      console.log('[Navbar] Could not parse background color:', bgColor);
+    }
+    
+    // MOBILE MENU TOGGLE
+    // Re-query in case DOM changed (mobileToggle already declared at top of function)
+    mobileToggle = document.getElementById('mobileToggle') ||
+                   document.querySelector('.mobile-toggle') ||
+                   document.querySelector('.hamburger') ||
+                   document.querySelector('.hamburger-menu') ||
+                   document.querySelector('.menu-toggle') ||
+                   document.querySelector('.burger-menu') ||
+                   document.querySelector('[aria-label="Menu"]') ||
+                   document.querySelector('[aria-label="תפריט"]');
+    
+    // EXPANDED SEARCH: Find nav menu by ID or class
+    const navMenu = document.getElementById('navMenu') ||
+                  document.querySelector('.nav-menu') ||
+                  document.querySelector('.nav-links') ||
+                  document.querySelector('nav ul:not(.submenu)');
+    
+    if (!mobileToggle || !navMenu) {
+      console.log('[Navbar] Mobile toggle or menu not found:', { toggle: !!mobileToggle, menu: !!navMenu });
+      return;
+    }
+    
+    // Ensure navMenu has ID for CSS targeting
+    if (!navMenu.id) {
+      navMenu.id = 'navMenu';
+    }
+    
+    console.log('[Navbar] Initializing mobile menu...');
+    
+    // Remove any existing event listeners by cloning the button
+    const newToggle = mobileToggle.cloneNode(true);
+    mobileToggle.parentNode.replaceChild(newToggle, mobileToggle);
+    
+    // Toggle menu handler (shared by click and touchend)
+    function handleToggle(e) {
+      e.preventDefault();
+      e.stopPropagation();
+      
+      const hamburgerIcon = newToggle.querySelector('.hamburger-icon');
+      const closeIcon = newToggle.querySelector('.close-icon');
+      const isActive = navMenu.classList.contains('active');
+      
+      if (isActive) {
+        // Close menu
+        navMenu.classList.remove('active');
+        if (hamburgerIcon) hamburgerIcon.style.setProperty('display', 'block', 'important');
+        if (closeIcon) closeIcon.style.setProperty('display', 'none', 'important');
+        document.body.style.overflow = '';
+        document.body.classList.remove('menu-open');
+        console.log('[Navbar] Menu closed');
+      } else {
+        // Open menu
+        navMenu.classList.add('active');
+        if (hamburgerIcon) hamburgerIcon.style.setProperty('display', 'none', 'important');
+        if (closeIcon) closeIcon.style.setProperty('display', 'block', 'important');
+        document.body.style.overflow = 'hidden';
+        document.body.classList.add('menu-open');
+        console.log('[Navbar] Menu opened');
+      }
+    }
+    
+    // Use click for desktop/emulation and touchend as iOS Safari fallback.
+    // Prevent double-fire with a timestamp guard.
+    var lastToggleTime = 0;
+    function guardedToggle(e) {
+      var now = Date.now();
+      if (now - lastToggleTime < 300) return;
+      lastToggleTime = now;
+      handleToggle(e);
+    }
+    
+    newToggle.addEventListener('click', guardedToggle);
+    newToggle.addEventListener('touchend', guardedToggle);
+
+    // Close the full-screen overlay menu on Escape
+    document.addEventListener('keydown', function(e) {
+      if ((e.key === 'Escape' || e.key === 'Esc') && navMenu.classList.contains('active')) {
+        const hamburgerIcon = newToggle.querySelector('.hamburger-icon');
+        const closeIcon = newToggle.querySelector('.close-icon');
+        navMenu.classList.remove('active');
+        if (hamburgerIcon) hamburgerIcon.style.setProperty('display', 'block', 'important');
+        if (closeIcon) closeIcon.style.setProperty('display', 'none', 'important');
+        document.body.style.overflow = '';
+        document.body.classList.remove('menu-open');
+        console.log('[Navbar] Menu closed (Escape)');
+      }
+    });
+    
+    // Close menu when clicking nav links (but NOT dropdown toggles)
+    const navLinks = navMenu.querySelectorAll('a');
+    navLinks.forEach(function(link) {
+      link.addEventListener('click', function() {
+        // Don't close if it's a dropdown child (unless it's a real navigation link)
+        if (this.getAttribute('href') === '#') return;
+        
+        const hamburgerIcon = newToggle.querySelector('.hamburger-icon');
+        const closeIcon = newToggle.querySelector('.close-icon');
+        
+        navMenu.classList.remove('active');
+        if (hamburgerIcon) hamburgerIcon.style.setProperty('display', 'block', 'important');
+        if (closeIcon) closeIcon.style.setProperty('display', 'none', 'important');
+        document.body.style.overflow = '';
+        document.body.classList.remove('menu-open');
+        console.log('[Navbar] Menu closed (link clicked)');
+      });
+    });
+    
+    // DROPDOWN MENU TOGGLE (for mobile and touch devices)
+    var dropdownToggles = navMenu.querySelectorAll('.dropdown-toggle');
+    dropdownToggles.forEach(function(toggle) {
+      toggle.addEventListener('click', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        var parent = this.closest('.nav-dropdown');
+        if (!parent) return;
+        
+        // Close other open dropdowns at the same level
+        var siblings = parent.parentNode.querySelectorAll('.nav-dropdown.open');
+        siblings.forEach(function(sib) {
+          if (sib !== parent) sib.classList.remove('open');
+        });
+        
+        parent.classList.toggle('open');
+        console.log('[Navbar] Dropdown toggled:', parent.classList.contains('open') ? 'open' : 'closed');
+      });
+    });
+    
+    // Close dropdowns when clicking outside
+    document.addEventListener('click', function(e) {
+      if (!e.target.closest('.nav-dropdown')) {
+        var openDropdowns = document.querySelectorAll('.nav-dropdown.open');
+        openDropdowns.forEach(function(dd) { dd.classList.remove('open'); });
+      }
+    });
+    
+    console.log('[Navbar] Dropdown handlers initialized for ' + dropdownToggles.length + ' dropdowns');
+    
+    // Phone button functionality (phoneBtn already declared at top of function)
+    if (phoneBtn) {
+      phoneBtn.addEventListener('click', function() {
+        // Get phone number from placeholder in page or use default
+        const phoneLinks = document.querySelectorAll('a[href^="tel:"]');
+        const phoneNumber = phoneLinks.length > 0 
+          ? phoneLinks[0].getAttribute('href').replace('tel:', '')
+          : '[business_phone]';
+        
+        window.location.href = 'tel:' + phoneNumber;
+        console.log('[Navbar] Phone button clicked');
+      });
+    }
+    
+    console.log('[Navbar] Mobile menu initialized successfully');
+    
+    // WhatsApp button visibility is now controlled via CSS (siteSettings).
+    // No JS-based desktop hiding — the button is visible on both mobile and desktop by default.
+  });
+})();
+
+</script>
+  
+  <main id="main">
+    <section class="collection-intro-section" data-layout-spec="קולקציה-intro" dir="rtl">
+  <div class="collection-intro-section__container">
+    <!-- Gold Seal Badge Decoration -->
+    <div class="collection-intro-section__seal" aria-hidden="true">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none">
+        <circle cx="32" cy="32" r="30" stroke="var(--accent)" stroke-width="2"/>
+        <circle cx="32" cy="32" r="24" stroke="var(--accent)" stroke-width="1" stroke-dasharray="3 3"/>
+        <text x="32" y="40" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="28" fill="var(--accent)" font-weight="500">S</text>
+      </svg>
+    </div>
+
+    <h1 class="collection-intro-section__title">
+      כל טבעת מספרת סיפור
+    </h1>
+
+    <p class="collection-intro-section__subtitle">
+      הקולקציה שלנו נולדת מכפיות וינטג' שעברו חיים שלמים. כל פריט מעוצב בעבודת יד, תוך שמירה על הדוגמאות העתיקות והפטינה המקורית שהופכת כל טבעת ליצירת אמנות ענידה, יחידה במינה ובעלת אופי.
+    </p>
+
+    <hr class="collection-intro-section__rule">
+
+    <p class="collection-intro-section__description" style="color: #1A1A1A !important">
+      אנו מחפשים כפיות עתיקות מרחבי העולם, בוחרים את הדוגמאות הייחודיות ביותר ומעניקים להן חיים חדשים כתכשיטים. התוצאה היא קו של טבעות עם אופי — שילוב של נוסטלגיה, אומנות וקיימות, המיועד למי שמחפש אקססוריז עם נשמה.
+    </p>
+  </div>
+
+  <!-- Bottom Divider: subtle gradient wash with faint sage edge line -->
+  <div class="collection-intro-section__divider-wrapper" aria-hidden="true">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="sage-wash" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="var(--bg-light)" stop-opacity="0"/>
+          <stop offset="100%" stop-color="var(--bg-light)" stop-opacity="0.9"/>
+        </linearGradient>
+      </defs>
+      <rect x="0" y="0" width="1200" height="80" fill="url(#sage-wash)"/>
+      <line x1="0" y1="79" x2="1200" y2="79" stroke="var(--secondary)" stroke-width="1" opacity="0.3"/>
+    </svg>
+  </div>
+</section>
+
+<section class="collection-gallery-section" data-layout-spec="קולקציה-gallery">
+  <div class="collection-gallery-section__container">
+    <!-- Section Header -->
+    <header class="collection-gallery-section__header">
+      <h2 class="collection-gallery-section__title">הקולקציה שלנו</h2>
+      <p class="collection-gallery-section__subtitle" style="color: #1A1A1A !important">טבעות בעלות אופי ונשמה, עשויות מכפיות וינטג' משוחזרות בעבודת יד</p>
+    </header>
+
+    <!-- Gallery Grid -->
+    <div class="collection-gallery-section__grid">
+      
+      <!-- Large Anchor Image 1 -->
+      <figure class="collection-gallery-section__item collection-gallery-section__item--large">
+        <div class="collection-gallery-section__image-wrapper">
+          <img loading="eager" fetchpriority="high" data-placeholder="collection-gallery-image-1" data-context="A close-up macro shot of a handcrafted silver spoon ring with ornate floral engravings, resting on a pale matte stone surface in bright natural light. The ring shows detailed vintage spoon patterns with soft oxidation in the crevices." width="600" height="600" src="/assets/site-collection-gallery-image-1.webp" alt="טבעת כפית מעוצבת עם חריטות פרחוניות">
+        </div>
+        <figcaption class="collection-gallery-section__caption">
+          <h3 class="collection-gallery-section__item-title">פריחת הכסף</h3>
+          <p class="collection-gallery-section__item-desc" style="color: #1A1A1A !important">טבעת בעבודת יד מכפית וינטג' עם עיטורי פרחים עדינים</p>
+        </figcaption>
+      </figure>
+
+      <!-- Small Tile 1 -->
+      <figure class="collection-gallery-section__item">
+        <div class="collection-gallery-section__image-wrapper">
+          <img loading="lazy" decoding="async" data-placeholder="collection-gallery-image-2" data-context="A minimal spoon-band ring with a smooth, clean finish, photographed on a textured linen fabric in soft morning light. The ring is simple and elegant, showing the gentle curve of the original spoon handle." width="400" height="400" src="/assets/site-collection-gallery-image-2.webp" alt="טבעת כפית מינימליסטית מעוצבת">
+        </div>
+        <figcaption class="collection-gallery-section__caption">
+          <h3 class="collection-gallery-section__item-title">עדן מינימלי</h3>
+          <p class="collection-gallery-section__item-desc" style="color: #1A1A1A !important">טבעת רצועה נקייה מכפית עתיקה</p>
+        </figcaption>
+      </figure>
+
+      <!-- Small Tile 2 -->
+      <figure class="collection-gallery-section__item">
+        <div class="collection-gallery-section__image-wrapper">
+          <img loading="lazy" decoding="async" data-placeholder="collection-gallery-image-3" data-context="A monogram-centered spoon ring featuring an engraved letter on dark oxidized silver, placed on matte kraft paper. The contrast between the dark patina and the bright natural light highlights the personalized engraving." width="400" height="400" src="/assets/site-collection-gallery-image-3.webp" alt="טבעת כפית עם מונוגרמה חרוטה">
+        </div>
+        <figcaption class="collection-gallery-section__caption">
+          <h3 class="collection-gallery-section__item-title">ראשי תיבות</h3>
+          <p class="collection-gallery-section__item-desc" style="color: #1A1A1A !important">טבעת אישית עם חריטת מונוגרמה מכפית כסף</p>
+        </figcaption>
+      </figure>
+
+      <!-- Small Tile 3 -->
+      <figure class="collection-gallery-section__item">
+        <div class="collection-gallery-section__image-wrapper">
+          <img loading="lazy" decoding="async" data-placeholder="collection-gallery-image-4" data-context="A softly oxidized spoon ring with a hammered texture, resting on a pale stone surface. The ring has a rustic, artisanal feel with subtle dark patina in the recessed areas, captured in bright diffused daylight." width="400" height="400" src="/assets/site-collection-gallery-image-4.webp" alt="טבעת כפית במרקם מוחלד עדין">
+        </div>
+        <figcaption class="collection-gallery-section__caption">
+          <h3 class="collection-gallery-section__item-title">מגע הזמן</h3>
+          <p class="collection-gallery-section__item-desc" style="color: #1A1A1A !important">טבעת במרקם פטיש ופטינה טבעית מכפית ישנה</p>
+        </figcaption>
+      </figure>
+
+      <!-- Small Tile 4 -->
+      <figure class="collection-gallery-section__item">
+        <div class="collection-gallery-section__image-wrapper">
+          <img loading="lazy" decoding="async" data-placeholder="collection-gallery-image-5" data-context="A detailed spoon ring with a twisted band design, photographed on neutral linen. The ring shows the intricate twist pattern of the original spoon handle, with soft highlights on the polished silver surface." width="400" height="400" src="/assets/site-collection-gallery-image-5.webp" alt="טבעת כפית בעיצוב שזור">
+        </div>
+        <figcaption class="collection-gallery-section__caption">
+          <h3 class="collection-gallery-section__item-title">שבילי כסף</h3>
+          <p class="collection-gallery-section__item-desc" style="color: #1A1A1A !important">טבעת שזורה מכפית וינטג' עם הברקה רכה</p>
+        </figcaption>
+      </figure>
+
+      <!-- Large Anchor Image 2 -->
+      <figure class="collection-gallery-section__item collection-gallery-section__item--large">
+        <div class="collection-gallery-section__image-wrapper">
+          <img loading="lazy" decoding="async" data-placeholder="collection-gallery-image-6" data-context="A wide-angle shot of a complete set of three spoon rings in different styles arranged on matte paper, showing the variety of the collection. The rings are grouped artistically with a vintage silver spoon partially visible in the background, shot in bright natural window light." width="600" height="600" src="/assets/site-collection-gallery-image-6.webp" alt="סט טבעות כפית מעוצבות במגוון סגנונות">
+        </div>
+        <figcaption class="collection-gallery-section__caption">
+          <h3 class="collection-gallery-section__item-title">שלישיית האופי</h3>
+          <p class="collection-gallery-section__item-desc" style="color: #1A1A1A !important">סט טבעות ייחודיות המספרות סיפור של אלגנטיות על-זמנית</p>
+        </figcaption>
+      </figure>
+
+    </div>
+
+    <!-- Decorative Vintage Label Card (Motif) -->
+    <div class="collection-gallery-section__vintage-label" aria-hidden="true">
+      <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 160 200" xmlns="http://www.w3.org/2000/svg">
+        <rect x="4" y="4" width="152" height="192" rx="2" fill="var(--bg-light)" stroke="var(--border-light)" stroke-width="1"/>
+        <line x1="16" y1="40" x2="144" y2="40" stroke="var(--border-light)" stroke-width="0.5"/>
+        <line x1="16" y1="160" x2="144" y2="160" stroke="var(--border-light)" stroke-width="0.5"/>
+        <!-- Botanical Sprig -->
+        <path d="M80,80 Q70,60 60,50 Q65,45 70,48 Q68,35 75,40 Q78,25 82,35 Q85,20 88,35 Q92,25 90,40 Q96,30 92,45 Q98,40 95,50 Q90,55 80,80Z" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.6"/>
+        <circle cx="80" cy="80" r="3" fill="var(--accent)" opacity="0.6"/>
+        <path d="M80,80 Q75,100 70,110" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.6"/>
+        <path d="M80,80 Q85,100 90,110" fill="none" stroke="var(--accent)" stroke-width="1" opacity="0.6"/>
+        <!-- Text Lines -->
+        <rect x="30" y="52" width="100" height="4" rx="2" fill="var(--text-muted)" opacity="0.4"/>
+        <rect x="40" y="62" width="80" height="2" rx="1" fill="var(--text-muted)" opacity="0.3"/>
+        <rect x="45" y="68" width="70" height="2" rx="1" fill="var(--text-muted)" opacity="0.3"/>
+        <rect x="30" y="170" width="100" height="4" rx="2" fill="var(--text-muted)" opacity="0.4"/>
+        <rect x="40" y="180" width="80" height="2" rx="1" fill="var(--text-muted)" opacity="0.3"/>
+      </svg>
+    </div>
+
+  </div>
+
+  <!-- Bottom Divider: Scalloped Archival-Card Edge -->
+  <div class="collection-gallery-section__divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 60" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,60 L0,30 Q50,15 100,25 T200,28 Q250,22 300,30 T400,25 Q450,28 500,22 T600,28 Q650,24 700,30 T800,25 Q850,28 900,22 T1000,28 Q1050,24 1100,30 T1200,25 L1200,60 Z" fill="var(--bg-light)"/>
+    </svg>
+  </div>
+</section>
+
+<section class="collection-benefits-section" data-layout-spec="קולקציה-benefits">
+  <div class="collection-benefits-container">
+    <!-- START Column: Heading + Paragraph -->
+    <div class="collection-benefits-content">
+      <h2 class="collection-benefits-heading">למה טבעות מכפיות וינטג'?</h2>
+      <p class="collection-benefits-description">כל טבעת באוסף נושאת סיפור ייחודי. אנו מעניקים חיים חדשים לכפיות עתיקות, והופכים אותן לתכשיטים בעלי אופי, מורשת וערך אקולוגי. גלו את היתרונות של ענידת אמנות לבישה.</p>
+      <!-- Decorative botanical sprig -->
+      <svg class="collection-benefits-sprig" data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 180 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M20,100 Q30,60 50,40 Q60,30 80,20 Q70,50 50,70 Q40,80 30,100" stroke="#C9A96A" stroke-width="1.2" fill="none" opacity="0.25"/>
+        <path d="M50,40 Q55,25 52,15" stroke="#C9A96A" stroke-width="1.2" fill="none" opacity="0.25"/>
+        <ellipse cx="52" cy="13" rx="3" ry="5" fill="#C9A96A" opacity="0.2"/>
+        <path d="M60,30 Q65,20 70,15" stroke="#C9A96A" stroke-width="1.2" fill="none" opacity="0.25"/>
+        <ellipse cx="71" cy="14" rx="2.5" ry="4" fill="#C9A96A" opacity="0.2"/>
+        <path d="M70,40 Q80,35 85,25" stroke="#C9A96A" stroke-width="1.2" fill="none" opacity="0.25"/>
+        <ellipse cx="86" cy="24" rx="2" ry="3.5" fill="#C9A96A" opacity="0.2"/>
+        <path d="M40,60 Q35,55 30,45" stroke="#C9A96A" stroke-width="1.2" fill="none" opacity="0.25"/>
+        <ellipse cx="29" cy="43" rx="2.5" ry="4.5" fill="#C9A96A" opacity="0.2"/>
+      </svg>
+    </div>
+    <!-- END Column: Three Value Panels -->
+    <div class="collection-benefits-panels">
+      <div class="collection-benefit-panel">
+        <div class="collection-benefit-icon" aria-hidden="true">
+          <svg data-element-type="icon" data-icon-type="svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="15" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M10,16 L14,20 L22,12" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="collection-benefit-title">ייחודיות שאין שניה לה</h3>
+        <p class="collection-benefit-text" style="color: #1A1A1A !important">כל טבעת היא יצירה יחידה במינה. דוגמת הכפית, שנת הייצור והפטינה הטבעית מבטיחים שלעולם לא תפגשו מישהי עם תכשיט זהה.</p>
+      </div>
+      <div class="collection-benefit-panel">
+        <div class="collection-benefit-icon" aria-hidden="true">
+          <svg data-element-type="icon" data-icon-type="svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="15" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M16,7 C16,7 10,12 10,17 C10,20.3 12.7,23 16,23 C19.3,23 22,20.3 22,17 C22,12 16,7 16,7 Z" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="16" cy="17" r="2" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3 class="collection-benefit-title">אופנה בת-קיימא</h3>
+        <p class="collection-benefit-text" style="color: #1A1A1A !important">בחירה בטבעת מכפית ממוחזרת היא אמירה סביבתית. אנו מצילים כלי כסף עתיקים ממגירות נשכחות והופכים אותם לאביזרים נצחיים שמכבדים את כדור הארץ.</p>
+      </div>
+      <div class="collection-benefit-panel">
+        <div class="collection-benefit-icon" aria-hidden="true">
+          <svg data-element-type="icon" data-icon-type="svg" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="16" cy="16" r="15" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M8,22 L12,18 L10,16 L14,12 L16,14 L18,10 L22,14 L20,16 L24,20 L20,22 L18,18 L16,20 L14,18 L12,22 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h3 class="collection-benefit-title">מורשת עם סיפור</h3>
+        <p class="collection-benefit-text" style="color: #1A1A1A !important">מאחורי כל טבעת מסתתר מסע. חריטות עדינות, סימני אומנות וצורניות עתיקה הופכים כל פריט לפתיחת שיחה – תכשיט שמחבר בין עבר להווה.</p>
+      </div>
+    </div>
+  </div>
+  <!-- Bottom Divider: Angled clip-path edge introducing darker section -->
+  <div class="collection-benefits-divider-wrapper">
+    <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M0,80 L0,20 L1200,80 L1200,80 Z" fill="var(--bg-dark)"/>
+    </svg>
+  </div>
+</section>
+
+<section class="collection-materials-section" data-layout-spec="קולקציה-materials">
+    <div class="collection-materials-section__container">
+        <h2 class="collection-materials-section__title">החומרים שמאחורי הטבעת</h2>
+        <p class="collection-materials-section__subtitle">כל טבעת מתחילה את דרכה ככפית וינטג' בעלת אופי ייחודי. אנו בוחרים בקפידה כפיות עתיקות, מכבדים את הפטינה שהזמן יצר, ומשמרים את החריטות העדינות תוך כדי תהליך העיצוב מחדש.</p>
+        
+        <div class="collection-materials-section__grid">
+            <!-- Panel 1: Sourcing -->
+            <div class="collection-materials-section__panel">
+                <div class="collection-materials-section__image-wrapper">
+                    <img loading="lazy" decoding="async" data-placeholder="collection-materials-image-1" data-context="A close-up macro photo of a vintage silver spoon with ornate engravings, showing delicate floral patterns and a soft, aged patina. The spoon handle curves elegantly, lit by warm, directional studio light that emphasizes the texture and depth of the metalwork. The background is a dark, moody charcoal." width="600" height="400" src="/assets/site-collection-materials-image-1.webp" alt="תקריב של כפית כסף וינטג' עם חריטות עדינות" class="collection-materials-section__image">
+                    <div class="collection-materials-section__image-border"></div>
+                </div>
+                <div class="collection-materials-section__content">
+                    <h3 class="collection-materials-section__panel-title">איתור ואיסוף</h3>
+                    <p class="collection-materials-section__panel-text">אנו מטיילים בשוקי פשפשים, ירידי עתיקות ומכירות אחוזה ברחבי העולם כדי לאתר כפיות בעלות סיפור. אנו בוחרים רק כלי כסף אמיתי או ציפוי כסף איכותי, תוך התמקדות בדגמים בעלי אופי אומנותי מובהק.</p>
+                </div>
+            </div>
+
+            <!-- Panel 2: Metal Character -->
+            <div class="collection-materials-section__panel">
+                <div class="collection-materials-section__image-wrapper">
+                    <img loading="lazy" decoding="async" data-placeholder="collection-materials-image-2" data-context="An extreme close-up of hammered and bent silver spoon metal, showing the organic texture, subtle hammer marks, and a beautiful natural patina. The lighting reveals the transition from the original spoon bowl to the newly shaped ring band, highlighting the artisanal craftsmanship." width="600" height="400" src="/assets/site-collection-materials-image-2.webp" alt="מרקם מתכת של כפית כסף המעוצבת לטבעת" class="collection-materials-section__image">
+                    <div class="collection-materials-section__image-border"></div>
+                </div>
+                <div class="collection-materials-section__content">
+                    <h3 class="collection-materials-section__panel-title">אופי המתכת</h3>
+                    <p class="collection-materials-section__panel-text">הכסף העתיק נושא עמו פטינה טבעית — שכבה של חמצון עדין המעניקה עומק וחום שאי אפשר לחקות. אנו משמרים את הפטינה הזו בקפידה, ומשלבים אותה בעיצוב הטבעת כעדות חיה להיסטוריה של החומר.</p>
+                </div>
+            </div>
+
+            <!-- Panel 3: Engravings -->
+            <div class="collection-materials-section__panel">
+                <div class="collection-materials-section__image-wrapper">
+                    <img loading="lazy" decoding="async" data-placeholder="collection-materials-image-3" data-context="A detailed macro shot of a preserved vintage engraving on a spoon ring. The image shows ornate script lettering and delicate floral motifs that have been carefully retained during the bending and shaping process. Warm, raking light emphasizes the three-dimensional quality of the engraving." width="600" height="400" src="/assets/site-collection-materials-image-3.webp" alt="תקריב של חריטה משומרת על טבעת מכפית" class="collection-materials-section__image">
+                    <div class="collection-materials-section__image-border"></div>
+                </div>
+                <div class="collection-materials-section__content">
+                    <h3 class="collection-materials-section__panel-title">שימור החריטות</h3>
+                    <p class="collection-materials-section__panel-text">החריטות המקוריות — ראשי תיבות, תאריכים, דגמים פרחוניים — הן נשמת אפה של הכפית. תהליך העיצוב שלנו מותאם אישית לכל פריט, כך שהחריטות היקרות מפז נשמרות בשלמותן והופכות למוקד העיצובי של הטבעת.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Divider: Deep-to-light vertical fade with narrow muted-gold contour line -->
+    <div class="collection-materials-section__divider-wrapper">
+        <svg data-no-icon-edit="true" aria-hidden="true" viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+                <linearGradient id="materials-fade" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="var(--bg-dark)" stop-opacity="1"/>
+                    <stop offset="100%" stop-color="var(--bg-dark)" stop-opacity="0"/>
+                </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="1200" height="80" fill="url(#materials-fade)"/>
+            <path d="M0,75 Q300,72 600,75 T1200,75" fill="var(--bg-light)" stroke="var(--accent)" stroke-width="1.5" stroke-opacity="0.6"/>
+        </svg>
+    </div>
+</section>
+
+<section class="collection-reviews-section" data-layout-spec="קולקציה-reviews">
+  <div class="reviews-container">
+    <div class="reviews-header">
+      <h2 class="reviews-title">מה אומרים עלינו</h2>
+      <p class="reviews-subtitle">הקולקציה שלנו זוכה לשבחים מכל מי שמחפש תכשיט עם אופי, סיפור ונוסטלגיה</p>
+    </div>
+    <div class="reviews-grid">
+      
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 מתוך 5 כוכבים">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <blockquote class="review-text">
+          <p>"כל טבעת היא סיפור בפני עצמה. קיבלתי טבעת מכפית וינטג' עם דוגמת פיליגרן עדינה, וכל פעם שאני עונדת אותה מישהו שואל מאיפה היא. התחושה שהיא נוצרה ממשהו עם עבר כל כך מיוחדת."</p>
+        </blockquote>
+        <footer class="review-author">
+          <span class="author-name">מיכל לוי</span>
+          <span class="author-title">אספנית תכשיטי וינטג'</span>
+        </footer>
+      </article>
+
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 מתוך 5 כוכבים">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <blockquote class="review-text">
+          <p>"האיכות מדהימה. קניתי טבעת לבת זוג שלי ליום הנישואין והיא פשוט התאהבה. העבודה הידנית מורגשת בכל פרט, והעובדה שזה ממוחזר הופכת את המתנה למשמעותית עוד יותר."</p>
+        </blockquote>
+        <footer class="review-author">
+          <span class="author-name">אבי כהן</span>
+          <span class="author-title">לקוח מרוצה</span>
+        </footer>
+      </article>
+
+      <article class="review-card">
+        <div class="review-stars" aria-label="5 מתוך 5 כוכבים">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        </div>
+        <blockquote class="review-text">
+          <p>"אני אוהבת תכשיטים שאין לאף אחת אחרת, וב'Sages‘ ring' מצאתי בדיוק את זה. כל טבעת היא יצירת אמנות קטנה. השירות היה אישי וחם, והאריזה הרגישה כמו פתיחת מתנה ממוזיאון."</p>
+        </blockquote>
+        <footer class="review-author">
+          <span class="author-name">נועה ישראלי</span>
+          <span class="author-title">מעצבת אופנה</span>
+        </footer>
+      </article>
+
+    </div>
+  </div>
+</section>
+  </main>
+  
+  <footer class="site-footer" dir="rtl">
+  <div class="footer-container">
+    <div class="footer-main">
+      <!-- Company Info -->
+      <div class="footer-col footer-company-col">
+        <img src="/assets/sages-ring-jewelry-accessories-logo.webp" alt="Sages‘ ring" class="logo">
+        <p class="footer-tagline">טבעות כפית בעבודת יד — אמנות לבישה עם סיפור, מורשת ומודעות אקולוגית.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-col footer-links-col">
+        <h4>ניווט מהיר</h4>
+        <ul class="footer-links">
+          <li><a href="/">בית</a></li>
+          <li><a href="/collection">קולקציה</a></li>
+          <li><a href="/about">אודות</a></li>
+          <li><a href="/contact">צור קשר</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="footer-col footer-contact-col">
+        <h4>צור קשר</h4>
+        <ul class="footer-contact">
+          <li>
+            <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+            <span class="contact-text"><a href="mailto:[business_email]">[business_email]</a></span>
+          </li>
+          <li>
+            <span class="contact-icon"><i class="fas fa-phone"></i></span>
+            <span class="contact-text"><a href="tel:[business_phone]">[business_phone]</a></span>
+          </li>
+          <li><a href="/"><span class="contact-icon"><i class="fas fa-map-marker-alt"></i></span>
+            <span class="contact-text">[business_address]</span></a></li>
+        </ul>
+      </div>
+
+      <!-- Business Hours -->
+      <div class="footer-col footer-hours-col">
+        <h4>שעות פעילות</h4>
+        <ul class="footer-hours">
+          <li><a href="/"><span class="hours-day">ימים א'–ה'</span> <span class="hours-time">09:00–18:00</span></a></li>
+          <li><a href="/"><span class="hours-day">יום ו'</span> <span class="hours-time">09:00–13:00</span></a></li>
+          <li><a href="/"><span class="hours-day">שבת</span> <span class="hours-time">סגור</span></a></li>
+        </ul>
+      </div>
+
+      <!-- Social Media -->
+      <div class="footer-col footer-social-col">
+        <h4>עקבו אחרינו</h4>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook" data-zappy-social-placeholder="true"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram" data-zappy-social-placeholder="true"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="WhatsApp" data-zappy-social-placeholder="true"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <div class="footer-container footer-bottom-inner">
+      <p class="footer-copyright">© 2026 Sages‘ ring. כל הזכויות שמורות.</p>
+      <div class="footer-bottom-links">
+        <a href="/privacy">מדיניות פרטיות</a>
+        <a href="/terms">תנאי שימוש</a>
+        <a href="/accessibility">נגישות</a>
+        <a href="https://zappy5.com" target="_blank" class="zappy-attribution">נוצר באמצעות Zappy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+  
+  <a href="https://wa.me/[whatsapp_handle]" class="whatsapp-float" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  
+  <div data-integration="accessibility:toolbar"></div>
+
+    <script src="/script.js"></script>
+
+    <script id="zappy-mobile-submenu-script">
+    (function() {
+      function initMobileSubmenuToggles() {
+        if (window.innerWidth > 768) {
+          document.querySelectorAll('.mobile-submenu-toggle').forEach(function(btn) { btn.remove(); });
+          document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) { menu.classList.remove('mobile-expanded'); });
+          return;
+        }
+        var items = document.querySelectorAll('.nav-menu li:has(.sub-menu), nav li:has(.sub-menu), .navbar li:has(.sub-menu), #navMenu li:has(.sub-menu)');
+        items.forEach(function(li) {
+          if (li.querySelector('.mobile-submenu-toggle')) return;
+          var submenu = li.querySelector('.sub-menu');
+          var parentLink = li.querySelector(':scope > a');
+          if (!submenu || !parentLink) return;
+          var toggleBtn = document.createElement('button');
+          toggleBtn.className = 'mobile-submenu-toggle';
+          toggleBtn.setAttribute('aria-label', 'Toggle submenu');
+          toggleBtn.setAttribute('type', 'button');
+          parentLink.insertAdjacentElement('afterend', toggleBtn);
+          toggleBtn.addEventListener('click', function(e) {
+            e.preventDefault(); e.stopPropagation();
+            document.querySelectorAll('.sub-menu.mobile-expanded').forEach(function(menu) {
+              if (menu !== submenu) { menu.classList.remove('mobile-expanded'); var t = menu.parentElement.querySelector('.mobile-submenu-toggle'); if(t) t.classList.remove('expanded'); }
+            });
+            submenu.classList.toggle('mobile-expanded');
+            toggleBtn.classList.toggle('expanded');
+          });
+        });
+      }
+      if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', initMobileSubmenuToggles); }
+      else { initMobileSubmenuToggles(); }
+      var resizeTimer; window.addEventListener('resize', function() { clearTimeout(resizeTimer); resizeTimer = setTimeout(initMobileSubmenuToggles, 250); });
+      // Re-initialize when mobile menu becomes visible (MutationObserver)
+      var observer = new MutationObserver(function(mutations) {
+        mutations.forEach(function(mutation) {
+          if (mutation.type === 'attributes') {
+            var target = mutation.target;
+            if (target.classList && (target.classList.contains('active') || target.classList.contains('open'))) {
+              setTimeout(initMobileSubmenuToggles, 100);
+            }
+          }
+        });
+      });
+      setTimeout(function() {
+        document.querySelectorAll('.mobile-menu, .nav-menu, #navMenu, nav').forEach(function(menu) {
+          observer.observe(menu, { attributes: true, attributeFilter: ['class', 'style'] });
+        });
+      }, 500);
+    })();
+    </script>
+</body>
+</html>
